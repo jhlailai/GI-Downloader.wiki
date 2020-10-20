@@ -11,3 +11,5 @@ Kindly contact me if any conflicts occur.
 Features required:
 1) Sorting in terms of format on downloaded pictures.
 2) Allowing of downloading customized sizes pictures.
+
+Low quality demo vid on 1 enhancement: https://www.youtube.com/watch?v=tm4bZMREgho&feature=youtu.be
